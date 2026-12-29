@@ -1,0 +1,59 @@
+.commands{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.commands select,.commands button{font-size:13px;max-width:100%;padding:6px 9px}
+#academy{padding:14px 18px;line-height:1.55;border-left:3px solid var(--green)}
+#academy details{margin:0;font-size:13px}
+#academy details[open]{flex-basis:100%}
+#academy p{margin:5px 0;color:#d0def5}
+#academy summary{cursor:pointer;color:#a6c5ed}
+#progress{width:85px;accent-color:var(--green)}
+#progressText,#stack{font:13px var(--mono);color:var(--green)}
+#unit{max-width:min(100%,340px)}
+#assignment{margin:3px 0 11px;font-size:15px}
+.objective{color:var(--muted);margin-top:10px;font-size:13px}
+#gradeResult:not(:empty){margin-top:10px;font:13px var(--mono);white-space:pre-wrap}
+.boardbar{padding:0 0 10px;color:var(--muted);font-size:13px}
+.fieldPair{display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px 10px;max-width:100%;min-width:0}
+.fieldPair select{max-width:100%;min-width:0}
+.fieldPair select:focus-visible{outline-offset:0}
+#digitPanel{display:flex;gap:20px;align-items:center;justify-content:center;padding:12px;background:#0d141e;border-radius:10px;margin-bottom:12px}
+#digit{line-height:0}
+#digitPanel label{font-size:12px}
+#pulse{color:var(--green);margin-top:6px}
+#lcd:not(.powered){opacity:.58}
+#lcd.powered{box-shadow:0 0 14px #bafa8330}
+#ports .bit{touch-action:none}
+.debugbar{padding:6px 10px;border-bottom:1px solid var(--edge)}
+.debugbar button{font-size:12px;padding:4px 7px;background:transparent;color:var(--muted)}
+.debugbar button:hover{color:white;background:#344963}
+#point:first-letter{color:#ff8585}
+#stack{font-size:12px;max-width:100%;white-space:nowrap;overflow-x:auto}
+#lines{cursor:pointer;min-width:55px}
+#lines>div{position:relative}
+#lines>div:hover{background:#586782;color:white}
+#lines>div[data-point="1"]::before{content:"";position:absolute;left:1px;top:6px;background:#ff6868;border:1px solid #571e2b;border-radius:50%;width:8px;height:8px}
+#watch tr.changed td{background:#20493f;color:#bcffde}
+#inspect{position:fixed;pointer-events:none;z-index:101;background:#eff5ff;color:#122133;max-width:80vw;font:13px var(--mono);border-radius:5px;padding:8px 11px;box-shadow:0 3px 14px #0005}
+@media print{#academy,#inspect{display:none}}
+
+#digitPanel{flex-wrap:wrap;gap:12px}
+#academy details p{max-width:80ch}
+@media(max-width:500px){.commands{gap:5px}.debugbar button{font-size:11px}.bits{gap:3px}}
+#completion,#origin{font-size:12px;color:var(--muted)}#completion.complete,#pdf,#quoteLabel{color:var(--green)}
+#sources{margin-top:5px}#quoteLabel{font-size:13px}#academy #gradeResult{font-size:14px}.tabs{flex-wrap:wrap}
+@media(max-width:520px){.tabs button{flex:1 1 43%}}@media print{#manual{display:none!important}}
+#pdfWindow{max-height:68vh;overflow:auto;background:#18202a;overscroll-behavior:contain}
+#pdfPaper{position:relative}
+#pdfPaper canvas{display:block;width:100%;height:auto}
+#pdfPaper span{position:absolute;background:#ffd50060;outline:2px solid #ee9b00;pointer-events:none}
+#pdfQuery{flex:1;min-width:120px;background:#0e151e;color:white;border:1px solid var(--edge);padding:9px;border-radius:6px}
+#pdfHits{max-height:125px;overflow:auto;margin:6px 0}
+#pdfHits button{display:block;width:100%;text-align:left;padding:5px 8px;overflow-wrap:anywhere;font-size:13px}
+#pdfHits b,#pdfName,#hitCount{color:var(--green)}
+#pdfName,#pdfMessage,#pageInfo{font-size:12px;overflow-wrap:anywhere;margin:6px 0}
+#pdfLicense{white-space:pre-wrap;max-height:170px;overflow:auto;font-size:12px}
+
+#settings{width:min(475px,91vw);padding:20px;border:1px solid #53667c;color:var(--text);background:#182230;border-radius:14px;box-shadow:0 18px 70px #0007}
+#settings::backdrop{background:#050a14aa}.prefHead{display:flex;align-items:center;justify-content:space-between;font-size:17px}
+.prefGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin:18px 0;font-size:14px}.prefGrid input[type=range]{display:block;margin:10px 0}
+.schoolBox{padding:14px;border:1px solid var(--edge);background:#101a25;border-radius:9px;font-size:14px}.schoolBox p{line-height:1.55;color:#c1cfe0}.schoolBox code{font-size:12px}
+#schoolBadge{font-size:11px;color:#ffd28a}#manual a{color:var(--green)}#localExcerpt{margin-top:8px;max-width:740px}#localExcerpt canvas{width:100%;display:block}
