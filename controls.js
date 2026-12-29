@@ -1,7 +1,0 @@
-$('examples').innerHTML=examples.map((e,i)=>`<option value="${i}">${esc(e.title)}</option>`).join('');
-$('run').onclick=run;$('pause').onclick=()=>{pause();status(T.pause_weiter_mit_einzelschritt);};$('step').onclick=step;$('reset').onclick=reset;$('load').onclick=setExample;$('format').onclick=format;$('complete').onclick=complete;
-$('check').onclick=()=>{if(workspace.learn)return $('grade').onclick();try{FA205.compile($('code').value,workspace.prefs);status(T.syntax_gepruft_starten_sie_das_programm)}catch(e){handleError(e)}};
-for(let i=0;i<2;i++)$('adc'+i).oninput=()=>{$('adcval'+i).textContent=$('adc'+i).value+' / 255';if(machine)machine.adc[i]=+$('adc'+i).value;};
-$('sendrx').onclick=()=>{try{boot();let s=$('rx').value;if([...s].some(c=>c.charCodeAt(0)>127)){status(T.rs232_unterstutzt_hier_ascii,true);return}machine.rx.push(...[...s].map(c=>c.charCodeAt(0)));$('rx').value='';status(T.daten_im_rs232_empfangspuffer_gespeichert)}catch(e){handleError(e)}};
-document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{currentTab=b.dataset.tab;document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('selected',x===b));['hardware','structure','manual','help'].forEach(id=>$(id).hidden=id!==currentTab);if(currentTab==='manual')showOwnPage(reader.page,reader.focus);if(currentTab==='structure'&&!lastSvg)diagram()});
-$('build').onclick=diagram;$('function').onchange=diagram;$('svg').onclick=()=>{diagram();if(lastSvg)download('FA205-structogram.svg',lastSvg,'image/svg+xml')};$('print').onclick=()=>{diagram();if(lastSvg)window.print()};

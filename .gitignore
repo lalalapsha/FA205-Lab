@@ -1,0 +1,15 @@
+# Private course material and personal projects
+*.pdf
+*.fa205
+*.zip
+*.jpeg
+*.jpg
+*.webp
+manual.json
+manual.py
+FA205-Lab-[0-9]*.html
+.env*
+node_modules/
+verify/
+.DS_Store
+Thumbs.db
