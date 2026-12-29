@@ -1,26 +1,22 @@
 # FA205 Lab
 
-**C programmieren, Schaltungen simulieren und den eigenen Lösungsweg prüfen.**
+**Deutsch** · [English](./README.en.md) · [Русский](./README.ru.md)
 
-FA205 Lab ist ein unabhängiges Lernprojekt für die Elektronikausbildung. Die Anwendung läuft offline in einer HTML-Datei. Oberfläche und Kurs sind auf Deutsch, Englisch und Russisch verfügbar.
+![0.10.6 Public  Offline  DE · EN · RU](./FA205-badges.svg)
 
-[Anwendung im Repository](./FA205-Lab-Public-0.10.6.html) · [Funktionsübersicht](./FA205-Lab-Funktionen.txt) · [Änderungen in 0.10.6 Public](./FA205-Lab-0.10.6.txt)
+**C programmieren und direkt sehen, welche LEDs aufleuchten.** FA205 Lab simuliert eine Mikrocontroller-Platine im Browser. Für die 60 Übungen brauchst du weder Hardware noch eine Internetverbindung.
 
-## English quick start
-
-Download **FA205-Lab-Public-0.10.6.html** and open it locally in a desktop browser. Click **Deutsch** in the top-right corner and select **English**. Open **Learning center** to try the 60 exercises. To search your own guidelines, choose **Guidelines → Open PDF**. Back up your work with **Save project** before updating. Imported exercises and PDF documents keep their original language.
-
-The application uses a limited C interpreter for learning. It does not produce firmware. The translation files in `src/` are `de.json`, `en.json` and `ru.json`. Run the build and tests listed below with Node.js 24.
+[HTML-Datei öffnen](./FA205-Lab-Public-0.10.6.html) · [Funktionen](./FA205-Lab-Funktionen.txt) · [Änderungen in 0.10.6](./FA205-Lab-0.10.6.txt)
 
 ## In zwei Minuten starten
 
-1. Oben auf **Anwendung im Repository** klicken und die Datei über **Download raw file** speichern. Alternativ die HTML-Datei aus dem aktuellen Release herunterladen.
-2. **FA205-Lab-Public-0.10.6.html** lokal in einem aktuellen Desktop-Browser öffnen. Es werden weder Konto noch Server benötigt.
-3. **Lernzentrum** öffnen und eine Aufgabe auswählen. Oder unter **Freies Programmieren** ein Beispiel laden und starten.
+1. Oben auf **HTML-Datei öffnen** klicken und die Datei über **Download raw file** speichern.
+2. **FA205-Lab-Public-0.10.6.html** in einem aktuellen Desktop-Browser öffnen. Konto und Server sind nicht erforderlich.
+3. Im **Lernzentrum** eine Aufgabe auswählen oder unter **Freies Programmieren** den Code unten einsetzen und **Starten** wählen. Die Sprache lässt sich oben rechts wechseln.
+
+![Der C-Editor und die beiden leuchtenden LEDs X7 und X0 im Simulator](./FA205-de.png)
 
 ### Erster Versuch
-
-Dieses Programm schaltet die beiden äußeren LEDs von PORTx ein. Was ändert sich bei `0x18`?
 
 ```c
 #include "controller.h"
@@ -33,11 +29,7 @@ int main(void)
 }
 ```
 
-Achte auf das kleine **x** in `PORTx`. Aufrufe wie `byte_init()` gehören in eine Funktion.
-
-## Unterrichtsmodus
-
-In **Einstellungen → Unterrichtsmodus** kannst du die verkürzte Schreibweise aus dem Unterricht verwenden. Einzelne Aufrufe von `byte_init`, `byte_write`, `bit_init` und `bit_write` vor der Definition von `main` werden in ihrer Reihenfolge am Anfang der Funktion ausgeführt. Die Option ist standardmäßig aus. Beim Export bleibt der Text unverändert. Für einen C-Compiler die Aufrufe in den Funktionskörper verschieben.
+Bei `0x81` leuchten X7 und X0. Ersetze den Wert durch `0x18` und starte erneut. Jetzt leuchten die beiden mittleren LEDs X4 und X3. Achte auf das kleine **x** in `PORTx`.
 
 ## Was kann die Anwendung?
 
@@ -52,6 +44,10 @@ In **Einstellungen → Unterrichtsmodus** kannst du die verkürzte Schreibweise 
 Die Lauflichtaufgaben stehen in Kapitel 7. Vier weitere Varianten aus dem früheren Übungsmodus sind als [optionale JSON-Dateien](./extras/de/) verfügbar. Zum Hinzufügen im Lernzentrum **Aufgabe importieren** wählen.
 
 Über **Aufgabe importieren** lässt sich [ein weiteres Beispiel zum ADC](./src/ADC-Fenster.json) laden. Das [Aufgabenformat](./src/Aufgaben-Prompt.txt) beschreibt die unterstützten Prüfungen.
+
+## Unterrichtsmodus
+
+In **Einstellungen → Unterrichtsmodus** kannst du die verkürzte Schreibweise aus dem Unterricht verwenden. Einzelne Aufrufe von `byte_init`, `byte_write`, `bit_init` und `bit_write` vor der Definition von `main` werden in ihrer Reihenfolge am Anfang der Funktion ausgeführt. Die Option ist standardmäßig aus. Beim Export bleibt der Text unverändert. Für einen C-Compiler die Aufrufe in den Funktionskörper verschieben.
 
 ## Eigene Daten und Unterrichtsmaterial
 
@@ -87,5 +83,4 @@ Der Build erzeugt `FA205-Lab-Public-0.10.6.html` im Hauptverzeichnis. Die automa
 
 ## Fehler melden
 
-Bitte in einem Issue die Version, den Browser, die Schritte zum Nachstellen, die genaue Meldung und möglichst ein kleines selbst geschriebenes Codebeispiel angeben. Persönliche Daten, Klassenarbeiten, fremde Unterlagen und vollständige Projektdateien bitte weglassen.
-
+Bitte in einem [neuen Issue](https://github.com/lalalapsha/FA205-Lab/issues/new) nach dieser [Vorlage](./FEHLER-MELDEN.md) die Version, den Browser, die Schritte zum Nachstellen, die genaue Meldung und möglichst ein kleines selbst geschriebenes Codebeispiel angeben. Persönliche Daten, Klassenarbeiten, fremde Unterlagen und vollständige Projektdateien bitte weglassen.
