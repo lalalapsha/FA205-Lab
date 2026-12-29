@@ -1,0 +1,24 @@
+{
+  "format": "FA205-Task/1",
+  "id": "light-ru-2",
+  "title": "Бегущие огни · B · Сдвиг битов",
+  "text": "Каждую секунду сдвигай светящийся бит влево. После X7 вернись к X0. PORTx · 1000 ms · 1 → 2 → 4 → 8 → 16 → 32 → 64 → 128 → …",
+  "hint": "Задержка идёт сразу после вывода.",
+  "why": "Начни с маски 1. Каждый сдвиг удваивает её. После 128 результат 256 при записи в uint8_t превращается в 0. Сразу восстанови 1, чтобы не было тёмной секунды.",
+  "solution": "#include \"controller.h\"\n#define LED PORTx\n\nint main(void)\n{\n    byte_init(LED, OUT);\n    byte_write(LED, 0);\n    uint8_t mask = 1;\n    while (1)\n    {\n        byte_write(LED, mask);\n        delay_ms(1000);\n        mask = mask << 1;\n        if (mask == 0) mask = 1;\n    }\n}\n",
+  "page": 7,
+  "test": {
+    "kind": "trace",
+    "values": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "ms": 1000
+  }
+}

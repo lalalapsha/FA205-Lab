@@ -1,0 +1,28 @@
+FA205 Lab 0.10.5 Public — Ein Lernzentrum für alle Aufgaben
+
+• Die Hauptnavigation enthält „Freies Programmieren“ und „Lernzentrum“.
+  Der bisherige Reiter „Übungen“ entfällt. Kapitel 7 enthält fünf Lauflichtaufgaben.
+• Die vier bisherigen Varianten stehen im Quellarchiv unter extras/de als
+  optionale JSON-Dateien bereit. Über „Aufgabe importieren“ lassen sie sich
+  einzeln hinzufügen. Der Grundkurs umfasst weiterhin 60 Aufgaben.
+• Vor dem Wechsel das Projekt als .fa205 speichern und anschließend importieren.
+  Projekte aus dem früheren Übungsmodus öffnen sich im freien Editor.
+
+FA205 Lab 0.10.5 Public — Все задания в учебном центре
+
+• В меню остались свободное программирование и учебный центр. Отдельная
+  вкладка заданий убрана. В главе 7 есть пять задач по бегущим огням.
+• Четыре прежних варианта доступны в архиве исходников в папке extras/ru.
+  Их можно добавить по одному через «Импорт задания». В основном курсе 60 заданий.
+• Перед обновлением сохрани проект в формате .fa205 и импортируй его
+  в новой версии. Проекты из прежнего режима заданий откроются в свободном редакторе.
+
+FA205 Lab 0.10.5 Public — One learning center
+
+• The two main modes are Free coding and Learning center. Chapter 7 includes
+  five running light exercises. The separate Practice tab has been removed.
+• The four earlier variants are optional JSON files under extras/en in the
+  source archive. Use Import exercise to add them individually. The core
+  course still has 60 exercises.
+• Save your project as a .fa205 file before updating and import it afterwards.
+  Projects saved in Practice mode open in Free coding.

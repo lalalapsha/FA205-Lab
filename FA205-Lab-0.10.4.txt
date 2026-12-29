@@ -1,0 +1,35 @@
+FA205 Lab 0.10.4 Public — Sprachauswahl und englische Ausgabe
+
+• Oben rechts öffnet die aktuelle Sprache ein Menü mit Deutsch, English und Русский.
+  Beim ersten Start ist Deutsch aktiv. Der Browser merkt sich die letzte Auswahl,
+  wenn lokaler Speicher verfügbar ist. Pfeiltasten, Eingabe und Esc werden unterstützt.
+• Die englische Ausgabe umfasst die Oberfläche, 60 Kursaufgaben, Hilfen,
+  Fehlermeldungen, Struktogramme und eine englische Prompt-Vorlage.
+• Beim Sprachwechsel bleiben Quelltext, Entwürfe und Lernfortschritt erhalten.
+  Die Simulation wird zurückgesetzt. Eigene Aufgaben und Original-PDFs
+  behalten ihre Sprache.
+• Die Übersetzungen liegen getrennt vom Programmcode. Interne Kommentare
+  sind englisch. Vor dem Update Projekte als .fa205 sichern.
+
+FA205 Lab 0.10.4 Public — Выбор языка и английская версия
+
+• Нажми на язык справа вверху и выбери Deutsch, English или Русский.
+  При первом запуске выбран немецкий. Браузер запоминает выбор, если
+  доступно локальное хранилище. Работают стрелки, Enter и Esc.
+• Переведены интерфейс, 60 заданий, справка, сообщения об ошибках,
+  структурограммы и шаблон промпта для дополнительных заданий.
+• При смене языка сохраняются код, черновики и прогресс. Симуляция
+  сбрасывается. Оригинальный PDF и импортированные задания сохраняют свой язык.
+• Переводы отделены от кода, внутренние комментарии написаны на английском.
+  Перед обновлением сохрани проект в формате .fa205.
+
+FA205 Lab 0.10.4 Public — Language menu and English edition
+
+• Select Deutsch, English or Русский in the top-right menu. German is the
+  default. The browser remembers your choice when local storage is available.
+• English is available for the interface, all 60 course exercises, help,
+  diagnostics, structure charts and the exercise prompt.
+• Changing languages resets the simulation and preserves code, drafts and
+  progress. Imported exercises and original PDFs keep their language.
+• Translations are separate from program logic. Back up your project as
+  a .fa205 file before updating.

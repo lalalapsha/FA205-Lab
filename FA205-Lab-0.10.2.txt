@@ -1,0 +1,29 @@
+FA205 Lab 0.10.2 Public — Offline-Suche in den Richtlinien
+
+• Unter „Richtlinien“ die eigene PDF-Datei öffnen und alle Seiten durchsuchen.
+  Treffer zeigen Seite und Text. Ein Klick öffnet und markiert die Fundstelle.
+• Seitenwechsel, Zoom und Sprung aus den Aufgaben funktionieren in der App.
+• „Im Browser speichern“ behält die PDF-Datei auf Wunsch für spätere Sitzungen.
+  Auf Schulrechnern einfach nur öffnen. „Aus Browser entfernen“ löscht die
+  lokale Kopie und lässt die Originaldatei unverändert.
+• Die PDF-Datei ist weder im Download noch im .fa205-Projekt enthalten.
+  Bei einem Browserwechsel oder nach dem Löschen der Browserdaten erneut öffnen.
+• Für die Textsuche ist eine Textschicht erforderlich. Keine OCR.
+  Unterstützt werden PDFs ohne Passwort bis 25 MB und 100 Seiten.
+
+Vor dem Update das Projekt als .fa205 sichern und anschließend importieren.
+
+FA205 Lab 0.10.2 Public — Офлайн-поиск в методичке
+
+• Во вкладке «Методичка» открой свой PDF и ищи по всем страницам.
+  Нажми на результат, чтобы перейти к найденному месту с подсветкой.
+• Работают перелистывание, масштабирование и переход из заданий.
+• «Сохранить в браузере» оставляет локальную копию для следующих запусков.
+  На школьном компьютере достаточно просто открыть PDF. «Удалить из браузера»
+  удаляет только сохранённую копию. Исходный файл остаётся на диске.
+• Методичка не включается в дистрибутив и файл проекта .fa205.
+  После смены браузера или очистки данных её нужно открыть заново.
+• Поиск работает по текстовому слою. Распознавания сканов нет.
+  Подходят файлы без пароля до 25 МБ и 100 страниц.
+
+Перед обновлением сохрани проект в формате .fa205 и импортируй в новую версию.

@@ -1,0 +1,32 @@
+FA205 Lab 0.10.1 Public — Eigene Lösungen und lokale PDF-Ansicht
+
+Erste öffentliche Variante der Version 0.10.1
+
+• 60 Aufgaben mit Lernfortschritt und separaten Entwürfen.
+• Beim ersten Aufgabenwechsel im selben Kapitel wird eigener Code übernommen.
+• Beide Prüftasten bewerten im Lernzentrum die aktive Lösung.
+• Import zusätzlicher Übungen als JSON, mit Beispiel und Prompt-Vorlage.
+• Hinweise zu den beiden ADC-Eingängen.
+• Die Seite „Richtlinien“ zeigt eine eigene lokale PDF-Datei an.
+  Die Broschüre und Arbeitsblätter sind nicht enthalten. Die Beispiele für
+  Taster, ADC und LCD sowie die Lauflichtaufgaben wurden überarbeitet.
+
+Zum Wechsel das bisherige Projekt als .fa205 speichern und hier importieren.
+Den PDF-Betrachter stellt der Browser bereit.
+
+FA205 Lab 0.10.1 Public — Свои решения и локальный просмотр PDF
+
+Первый публичный вариант версии 0.10.1
+
+• 60 заданий с прогрессом и отдельными черновиками.
+• При первом переходе внутри главы переносится свой код.
+• Обе кнопки проверки в учебном центре оценивают активное решение.
+• Импорт дополнительных упражнений в JSON, пример и шаблон промпта.
+• Пояснения к двум входам ADC.
+• Во вкладке «Методичка» можно выбрать свой локальный PDF.
+  Брошюра и школьные листки в комплект не входят. Переработаны примеры
+  для кнопки, ADC, LCD и формулировки упражнений по бегущим огням.
+
+Для перехода сохрани прежний проект как .fa205 и импортируй его здесь.
+Возможности просмотра PDF зависят от браузера.
+

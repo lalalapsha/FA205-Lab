@@ -1,0 +1,20 @@
+FA205 Lab 0.10.6 Public — Lesbare Beschriftungen
+
+• Mehr Abstand zwischen Beschriftung und Auswahlfeld für Geschwindigkeit,
+  Anzeige und LED-Anzahl. Beim Tastaturfokus bleibt der Text gut lesbar.
+• Die HTML-Datei trägt die Versionsnummer. Vor dem Wechsel das Projekt
+  als .fa205 speichern und in der neuen Version öffnen.
+
+FA205 Lab 0.10.6 Public — Чёткие подписи полей
+
+• Увеличен отступ у полей скорости, индикатора и количества светодиодов.
+  При переходе клавишей Tab рамка фокуса оставляет текст открытым.
+• В имени HTML-файла теперь есть номер версии. Перед обновлением
+  сохрани проект в формате .fa205 и открой его в новой версии.
+
+FA205 Lab 0.10.6 Public — Clearer labels
+
+• Added space between labels and selectors for speed, display and LED
+  count. Keyboard focus stays clear of the text.
+• The HTML filename includes the version number. Save your project as
+  a .fa205 file before updating and open it in the new version.

@@ -1,0 +1,24 @@
+{
+  "format": "FA205-Task/1",
+  "id": "light-en-1",
+  "title": "Running lights · A · Branches",
+  "text": "Analyze the sequence. Use if and else to drive PORTx. Change the pattern every second and repeat. PORTx · 1000 ms · 1 → 2 → 4 → 8 → 16 → 32 → 64 → 128 → …",
+  "hint": "Place the delay immediately after writing the output.",
+  "why": "The counter selects one output per step. After eight steps, the sequence repeats.",
+  "solution": "#include \"controller.h\"\n#define LED PORTx\n\nint main(void)\n{\n    byte_init(LED, OUT);\n    byte_write(LED, 0);\n    uint8_t i = 0;\n    while (1)\n    {\n        if (i == 0) byte_write(LED, 1);\n        else if (i == 1) byte_write(LED, 2);\n        else if (i == 2) byte_write(LED, 4);\n        else if (i == 3) byte_write(LED, 8);\n        else if (i == 4) byte_write(LED, 16);\n        else if (i == 5) byte_write(LED, 32);\n        else if (i == 6) byte_write(LED, 64);\n        else byte_write(LED, 128);\n        delay_ms(1000);\n        i++;\n        if (i == 8) i = 0;\n    }\n}\n",
+  "page": 7,
+  "test": {
+    "kind": "trace",
+    "values": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "ms": 1000
+  }
+}

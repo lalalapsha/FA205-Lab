@@ -1,0 +1,92 @@
+FA205 Lab — Funktionsübersicht
+Stand 0.10.6 Public · Deutsch / Русский / English
+
+FA205 Lab läuft als einzelne HTML-Datei offline im Browser. Die Oberfläche
+ist auf Deutsch, Englisch und Russisch verfügbar. Der Lerninterpreter unterstützt
+einen Teil von C und simuliert ausgewählte Funktionen der FA-205-Bibliotheken.
+
+Programmieren
+  1. Eigene C-Programme und Beispiele in mehreren Registerkarten bearbeiten.
+  2. Syntaxfarben, Einrückung, Klammerpaare, Codevorschläge, Suche und
+     Ersetzen sowie Rückgängig und Wiederholen nutzen.
+  3. Code prüfen, Fehlerstellen aufrufen und Programme ausführen. Optionaler Unterrichtsmodus für Portaufrufe vor main().
+  4. Mit Haltepunkten, Einzelschritten und „Bis zum Cursor“ debuggen.
+     Variablen, Wertänderungen und den Aufrufstapel verfolgen.
+
+Simulieren und darstellen
+  5. PORTx und PORTy mit LEDs, Schaltern und Tastern testen.
+  6. Eine Siebensegmentanzeige mit Dezimalpunkt konfigurieren.
+  7. Zwei ADC-Eingänge, PWM, ein 2×16-LCD und die serielle Schnittstelle
+     RS232 simulieren.
+  8. Struktogramme aus C-Code erzeugen, als SVG speichern oder drucken.
+
+Lernen und nachschlagen
+  9. 60 Aufgaben in zwölf Kapiteln im Lernzentrum bearbeiten.
+ 10. Theorie, Hinweise, Erklärungen und Musterlösungen nachschlagen.
+ 11. Lösungen automatisch prüfen und den Lernfortschritt verfolgen.
+ 12. Pro Aufgabe einen eigenen Entwurf speichern und wieder öffnen.
+ 13. Eigene Aufgaben im JSON-Format importieren und eine Prompt-Vorlage
+     für weitere Aufgaben herunterladen.
+ 14. Eigene PDF-Datei durchsuchen, Treffer markieren und Seitenausschnitte in den Aufgaben ansehen.
+
+Speichern und weitergeben
+ 15. C-Dateien öffnen und speichern. Ganze Projekte mit Entwürfen,
+     Geräteeinstellungen, Zusatzaufgaben und Fortschritt als .fa205 übertragen.
+
+
+FA205 Lab — Возможности программы
+Версия 0.10.6 Public
+
+FA205 Lab работает офлайн в браузере из одного HTML-файла. Интерфейс доступен
+на немецком, английском и русском. Учебный интерпретатор поддерживает часть языка C
+и моделирует отдельные функции библиотек FA 205.
+
+Программирование
+  1. Работа со своими программами на C и примерами в нескольких вкладках.
+  2. Подсветка синтаксиса, отступы, парные скобки, автодополнение,
+     поиск и замена, отмена и повтор действий.
+  3. Проверка и запуск программ, переход к строке с ошибкой. Школьный режим для вызовов перед main().
+  4. Отладка по шагам, точки останова и выполнение до курсора.
+     Просмотр переменных, изменений значений и стека вызовов.
+
+Симуляция и визуализация
+  5. Порты PORTx и PORTy, светодиоды, переключатели и кнопки.
+  6. Настраиваемый семисегментный индикатор с десятичной точкой.
+  7. Два входа ADC, ШИМ (PWM), дисплей LCD 2×16 и последовательный порт RS232.
+  8. Построение структурограмм по коду C, экспорт в SVG и печать.
+
+Обучение и справка
+  9. Учебный центр с 60 заданиями по 12 темам.
+ 10. Теория, подсказки, объяснения и образцы решений.
+ 11. Автоматическая проверка решений и учёт прогресса.
+ 12. Сохранение и восстановление отдельного черновика для каждого задания.
+ 13. Импорт своих заданий в формате JSON и шаблон промпта для создания новых.
+ 14. Поиск по своей методичке, подсветка совпадений и фрагменты страниц в заданиях.
+
+Сохранение и обмен
+ 15. Открытие и сохранение файлов C. Перенос проекта с черновиками,
+     настройками оборудования, дополнительными заданиями и прогрессом
+     в одном файле .fa205.
+
+
+FA205 Lab — Feature overview
+Version 0.10.6 Public
+
+The app runs offline in a single HTML file. The top-right menu offers
+German, English and Russian. The interpreter supports a subset of C.
+
+  1. Edit independent C programs and examples in separate tabs.
+  2. Use syntax highlighting, completion, indentation, search and undo.
+  3. Check and run programs with optional classroom mode.
+  4. Step through code, set breakpoints and inspect variables and calls.
+  5. Simulate ports, LEDs, switches and push buttons.
+  6. Configure a seven-segment display with a decimal point.
+  7. Simulate two ADC channels, PWM, a 2×16 LCD and RS232.
+  8. Generate structure charts from C, print them or save them as SVG.
+  9. Work through 60 exercises in 12 chapters in the learning center.
+ 10. Review short explanations, hints and sample solutions.
+ 11. Test your code and track progress.
+ 12. Keep an individual draft for every exercise.
+ 13. Import JSON exercises and download a prompt template.
+ 14. Search a local PDF and view excerpts alongside exercises.
+ 15. Save C files and transfer projects with settings and progress.

@@ -1,0 +1,30 @@
+FA205 Lab 0.10.3 Public — Unterrichtsmodus und Seitenausschnitte
+
+• In „Einstellungen“ lässt sich der Unterrichtsmodus einschalten.
+  Standardmäßig gelten die üblichen C-Regeln. Im Unterrichtsmodus werden
+  byte_init, byte_write, bit_init und bit_write vor der Definition von main
+  wie Anweisungen am Anfang von main ausgeführt. Beim Speichern als .c
+  bleibt der Quelltext unverändert. Für einen C-Compiler diese Aufrufe
+  in den Funktionskörper verschieben.
+• Die Einstellung gilt für das Projekt, auch für Tests und Struktogramme.
+  Ein Wechsel setzt die laufende Simulation zurück.
+• Bei PORTX und PORTY in #define erscheint ein Hinweis auf PORTx und PORTy.
+• Die öffentliche Ausgabe enthält keine Richtlinien. Unter „Richtlinien“ die eigene PDF-Datei öffnen.
+  Passende Seitenausschnitte erscheinen in den Aufgaben des Lernzentrums.
+  Der externe Verweis führt zu einer Kopie auf Mikrocontroller.net.
+• Vor dem Wechsel das Projekt als .fa205 sichern und anschließend importieren.
+
+FA205 Lab 0.10.3 Public — Школьный режим и фрагменты методички
+
+• В настройках появился школьный режим. По умолчанию действуют обычные
+  правила C. Школьный режим выполняет byte_init, byte_write, bit_init и
+  bit_write перед определением main так, как если бы они находились в начале main.
+  При сохранении в .c исходный текст не меняется. Для компилятора C
+  перенеси вызовы внутрь функции.
+• Режим действует для всего проекта, включая проверку заданий и структурограммы.
+  Переключение сбрасывает симуляцию.
+• Для PORTX и PORTY в #define появилась подсказка о регистре букв.
+• В Public открой свой PDF во вкладке «Методичка». В поставку он не входит.
+  Фрагменты страниц показываются в заданиях учебного центра.
+  Внешняя ссылка ведёт на копию документа на Mikrocontroller.net.
+• Для перехода сохрани проект в формате .fa205 и импортируй его в новой версии.
